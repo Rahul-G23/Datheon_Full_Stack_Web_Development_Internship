@@ -87,13 +87,13 @@ Individual project repositories are also linked above for direct access to their
 
 ## 🚀 Deployment
 
-All three projects have been deployed and are accessible through their respective live demo links.
+All three projects have been deployed on Vercel. You can access their live versions using the links below.
 
-| Task | Project | Deployment |
+| Task | Project | Live Deployment |
 |---|---|---|
-| Task 1 | Personal Developer Portfolio | Vercel |
-| Task 2 | TaskNest | Vercel |
-| Task 3 | WeatherWise | Vercel |
+| Task 1 | Personal Developer Portfolio | [View Live Demo](https://rahul-portfolio-five-xi.vercel.app/) |
+| Task 2 | TaskNest | [View Live Demo](https://task-nest-rose.vercel.app/) |
+| Task 3 | WeatherWise | [View Live Demo](https://weather-wise-delta-silk.vercel.app/) |
 
 ---
 
